@@ -89,6 +89,9 @@ function getSearchURL(query) {
 
 function search() {
     const userInput = inputSearch.value;
+
+    if (!userInput) return;
+
     let url; 
 
     // If it is to a specific URL, simply go to the URL, if they did not select a tool
